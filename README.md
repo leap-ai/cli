@@ -148,6 +148,6 @@ npm run check
 - [Leap TypeScript SDK (`@leap-ai/sdk`)](https://github.com/leap-ai/leap-js)
 - [Leap Homebrew tap (`leap-ai/homebrew-tap`)](https://github.com/leap-ai/homebrew-tap)
 - [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills)
-- [Wallpapers AI (Next.js starter)](https://github.com/leap-ai/wallpapers-ai) · [Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)
+- [App Templates (Next.js studio starter)](https://github.com/leap-ai/app-templates) · [Wallpapers AI](https://github.com/leap-ai/wallpapers-ai) · [Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)
 - [All Leap GitHub examples](https://www.tryleap.ai/docs/examples/github?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_examples)
 - [Leap CLI documentation](https://www.tryleap.ai/docs/cli?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Leap API docs](https://www.tryleap.ai/docs?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Security policy](SECURITY.md) · [MIT License](LICENSE)
