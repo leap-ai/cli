@@ -1,10 +1,10 @@
 {
   "name": "@leap-ai/cli",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official command-line tool for the Leap API — discover flagship image, video, audio, and 3D models, check exact quotes, and generate with built-in spend limits.",
   "license": "MIT",
   "author": "Fuen, Inc.",
-  "homepage": "https://www.tryleap.ai/docs",
+  "homepage": "https://www.tryleap.ai/docs/cli",
   "repository": {
     "type": "git",
     "url": "https://github.com/leap-ai/cli.git"
@@ -45,7 +45,7 @@
     "check": "npm run build && npm run typecheck && npm test"
   },
   "devDependencies": {
-    "@leap-ai/sdk": "https://github.com/leap-ai/leap-js/releases/download/v2.0.1/leap-ai-sdk-2.0.1.tgz",
+    "@leap-ai/sdk": "^2.0.2",
     "@types/node": "^22.10.0",
     "tsup": "^8.4.0",
     "typescript": "^5.8.2"

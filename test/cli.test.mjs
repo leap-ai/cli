@@ -758,7 +758,7 @@ test("compiled CLI binary executes end-to-end against a real local HTTP server",
   try {
     const cliBin = path.resolve(import.meta.dirname, "../dist/cli.js");
     const { stdout: versionOut } = await execFileAsync(process.execPath, [cliBin, "--version"], { encoding: "utf8" });
-    assert.equal(versionOut.trim(), "1.0.0");
+    assert.equal(versionOut.trim(), "1.0.1");
 
     const { stdout: listOut } = await execFileAsync(process.execPath, [cliBin, "models", "list", "--flagship"], {
       encoding: "utf8",

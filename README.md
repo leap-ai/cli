@@ -13,17 +13,20 @@ Official command-line tool for the [Leap API](https://www.tryleap.ai/developers?
 Requires Node.js 20 or later.
 
 ```sh
-# Install with Homebrew (macOS and Linux)
-brew install leap-ai/tap/leap
-
-# Install from npm (once @leap-ai/cli is published)
+# Install from npm
 npm install -g @leap-ai/cli
 
-# Or install the prebuilt release tarball (works on npm 10, 11, and 12 with zero runtime dependencies)
-curl -fsSLO https://github.com/leap-ai/cli/releases/download/v1.0.0/leap-ai-cli-1.0.0.tgz
-npm install -g ./leap-ai-cli-1.0.0.tgz
+# Or install with Homebrew (macOS and Linux)
+brew install leap-ai/tap/leap
 
-# Or build locally from source (use --allow-remote=root on npm 12 until @leap-ai/sdk is on npm)
+# Or run without global install
+npx @leap-ai/cli models list --flagship
+
+# Or install the prebuilt release tarball
+curl -fsSLO https://github.com/leap-ai/cli/releases/download/v1.0.1/leap-ai-cli-1.0.1.tgz
+npm install -g ./leap-ai-cli-1.0.1.tgz
+
+# Or build locally from source
 git clone https://github.com/leap-ai/cli.git
 cd cli && npm ci && npm run build && npm link
 ```
@@ -145,9 +148,10 @@ npm run check
 
 ## Related Leap repositories
 
+- Packages: [npm `@leap-ai/cli`](https://www.npmjs.com/package/@leap-ai/cli) · [npm `@leap-ai/sdk`](https://www.npmjs.com/package/@leap-ai/sdk) · [PyPI `leap-ai`](https://pypi.org/project/leap-ai/)
 - [Leap TypeScript SDK (`@leap-ai/sdk`)](https://github.com/leap-ai/leap-js) · [Leap Python SDK (`leap-ai`)](https://github.com/leap-ai/leap-python)
 - [Leap Homebrew tap (`leap-ai/homebrew-tap`)](https://github.com/leap-ai/homebrew-tap)
 - [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills)
 - [App Templates (Next.js studio starter)](https://github.com/leap-ai/app-templates) · [Wallpapers AI](https://github.com/leap-ai/wallpapers-ai) · [Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)
 - [All Leap GitHub examples](https://www.tryleap.ai/docs/examples/github?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_examples)
-- [Leap (tryleap.ai)](https://www.tryleap.ai?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_home) · [Leap CLI documentation](https://www.tryleap.ai/docs/cli?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Leap API docs](https://www.tryleap.ai/docs?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Security policy](SECURITY.md) · [MIT License](LICENSE)
+- [Leap (tryleap.ai)](https://www.tryleap.ai?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_home) · [Leap Developers](https://www.tryleap.ai/developers?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_developers) · [Leap CLI documentation](https://www.tryleap.ai/docs/cli?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Leap API docs](https://www.tryleap.ai/docs?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Security policy](SECURITY.md) · [MIT License](LICENSE)
