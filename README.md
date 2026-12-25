@@ -13,6 +13,9 @@ Official command-line tool for the [Leap API](https://www.tryleap.ai/developers?
 Requires Node.js 20 or later.
 
 ```sh
+# Install with Homebrew (macOS and Linux)
+brew install leap-ai/tap/leap
+
 # Install from npm (once @leap-ai/cli is published)
 npm install -g @leap-ai/cli
 
