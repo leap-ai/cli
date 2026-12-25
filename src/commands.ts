@@ -25,7 +25,7 @@ import { buildModelInput, readJsonFileBounded } from "./input.js";
 import { formatNanoUsd, parseUsdToNano, sumNanoUsd } from "./money.js";
 import { authorizeSpend, SpendPolicyError } from "./spend.js";
 
-export const CLI_VERSION = "1.0.0";
+export const CLI_VERSION = "1.0.1";
 
 export const FLAGSHIP_MODELS = new Set([
   "google/nano-banana-3",
