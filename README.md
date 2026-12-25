@@ -145,9 +145,9 @@ npm run check
 
 ## Related Leap repositories
 
-- [Leap TypeScript SDK (`@leap-ai/sdk`)](https://github.com/leap-ai/leap-js)
+- [Leap TypeScript SDK (`@leap-ai/sdk`)](https://github.com/leap-ai/leap-js) · [Leap Python SDK (`leap-ai`)](https://github.com/leap-ai/leap-python)
 - [Leap Homebrew tap (`leap-ai/homebrew-tap`)](https://github.com/leap-ai/homebrew-tap)
 - [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills)
 - [App Templates (Next.js studio starter)](https://github.com/leap-ai/app-templates) · [Wallpapers AI](https://github.com/leap-ai/wallpapers-ai) · [Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)
 - [All Leap GitHub examples](https://www.tryleap.ai/docs/examples/github?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_examples)
-- [Leap CLI documentation](https://www.tryleap.ai/docs/cli?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Leap API docs](https://www.tryleap.ai/docs?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Security policy](SECURITY.md) · [MIT License](LICENSE)
+- [Leap (tryleap.ai)](https://www.tryleap.ai?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_home) · [Leap CLI documentation](https://www.tryleap.ai/docs/cli?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Leap API docs](https://www.tryleap.ai/docs?utm_source=github&utm_medium=referral&utm_campaign=cli&utm_content=readme_docs) · [Security policy](SECURITY.md) · [MIT License](LICENSE)
